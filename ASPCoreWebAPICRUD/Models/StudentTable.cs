@@ -1,0 +1,19 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace ASPCoreWebAPICRUD.Models;
+
+public partial class StudentTable
+{
+    public string? Id { get; set; }
+
+    public string? StudentName { get; set; }
+
+    public string? StudentGender { get; set; }
+
+    public string? Age { get; set; }
+
+    public string? Standard { get; set; }
+
+    public string? FatherName { get; set; }
+}
